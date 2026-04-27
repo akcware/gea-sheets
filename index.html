@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sheet Editor — Gea vs React</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      html {
+        font-family:
+          ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+          'Noto Color Emoji';
+        line-height: 1.5;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        font-family: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      ;(() => {
+        const blurActiveElement = () => {
+          const active = document.activeElement
+          if (active instanceof HTMLElement) active.blur()
+        }
+        window.addEventListener('beforeunload', blurActiveElement, true)
+        window.addEventListener('pagehide', blurActiveElement, true)
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'hidden') blurActiveElement()
+        }, true)
+      })()
+    </script>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

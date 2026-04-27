@@ -1,0 +1,34 @@
+{
+  "name": "gea-sheets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite build && vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@geajs/core": "file:../gea/packages/gea",
+    "@geajs/ui": "file:../gea/packages/gea-ui",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "shiki": "^4.0.2",
+    "use-sync-external-store": "^1.6.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@geajs/vite-plugin": "file:../gea/packages/vite-plugin-gea",
+    "@tailwindcss/vite": "^4.2.4",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "happy-dom": "^20.8.9",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.2"
+  }
+}
